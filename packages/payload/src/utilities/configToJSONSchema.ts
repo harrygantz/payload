@@ -1566,6 +1566,7 @@ export function registerExplicitInterface({
     }
     const inputName = `${interfaceName}Input`
     claimInterfaceName(interfaceNameDefinitions, inputName, getSchema(inputName), interfaceName)
+    markExplicitInterfaceName(interfaceNameDefinitions, inputName)
     return inputName
   }
   claimInterfaceName(
